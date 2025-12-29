@@ -1,5 +1,8 @@
 # 🏠 Overview
 This page provides a guide for customizing your MineSphere template. It is designed to help server owners or developers personalize their landing page to match their branding and server identity. 
+> [!NOTE]
+> If you still have questions or encounter any issues during installation, please reach out trough following support channels:
+> - **[Support (Forums)](https://www.robiofficial.com/t/support)**
 
 ## 🖼️ Background
 The background is set via CSS in the `<style>` section:
