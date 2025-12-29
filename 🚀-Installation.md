@@ -6,7 +6,7 @@ MineSphere Template is static website and does not require a backend or database
 > - **[Support (Forums)](https://www.robiofficial.com/t/support)**
 
 # 🚀 Installation
-### Step 1: Access Your Hosting (FTP) Panel
+### Step 1️⃣: Access Your Hosting (FTP) Panel
 - **Option A:** Hosting File Manager (most common)
 1. Log in to your hosting control panel (cPanel/Plesk)
 2. Open File Manager
@@ -16,7 +16,7 @@ MineSphere Template is static website and does not require a backend or database
 > I recommend using **[FileZilla](https://filezilla-project.org/)** which is free FTP solution and easy to use.  
 > Enter: Host (FTP server), Username, Password, Port (usually 21). Click Connect.
 
-### Step 2: Open the Correct Website Folder
+### Step 2️⃣: Open the Correct Website Folder
 Navigate to one of these common folders (depends on Hosting service):
 - `public_html` (most common)
 - `www`
@@ -24,12 +24,12 @@ Navigate to one of these common folders (depends on Hosting service):
 > [!WARNING]
 > This is the **root folder** of your website.
 
-### Step 3: Upload
+### Step 3️⃣: Upload
 1. Click Upload (File Manager) or Drag and drop `index.html` into the root folder.
 > [!TIP]
 > If and old `index.html` exists then rename it or replace it if you no longer need it.
 
-### Step 4: Check Your Website
+### Step 4️⃣: Check Your Website
 1. Open browser.
 2. Go to your domain.
 
