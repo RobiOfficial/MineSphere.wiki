@@ -33,11 +33,11 @@ Community forums are a great place to share ideas, showcase work, and request fe
 - - Screenshots or code snippets if relevant
 - Feature requests can also be posted in the Forums.
 
-# Contributor Recognition
-### GitHub
+# 🎖️ Contributor Recognition
+### 🔩 GitHub
 - All accepted pull requests and contributions are listed under the Contributors tab in the repository.
 - This ensures your work is credited and visible to the community.
 
-### Forums (optional)
+### 📎 Forums (optional)
 - Active contributors who share work in Showcase, Extensions, or Resources will be highlighted on the forums.
 - Community recognition encourages collaboration and allows users to find high-quality contributions easily.
